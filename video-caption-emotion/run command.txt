@@ -1,0 +1,1 @@
+start "Backend" cmd /c "uvicorn backend.app:app" & streamlit run frontend/streamlit_app.py

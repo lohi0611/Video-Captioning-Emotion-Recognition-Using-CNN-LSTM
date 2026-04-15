@@ -1,0 +1,11 @@
+tensorflow==2.0.0
+numpy
+opencv-python
+nltk
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+imageio
+imageio-ffmpeg
